@@ -23,7 +23,7 @@ The table shows the $10 million portfolio drawn from the 300 most liquid eligibl
 
 The Simplex LP earned the highest return, but its Sharpe ratio was almost identical to the S&P 500’s and its worst drawdown was nearly twice as large. The robust LP reduced that drawdown by about 12 percentage points. Minimum variance had the smallest drawdown and about half the S&P 500’s realized variance.
 
-The growth chart is in `results/growth.png`. The other fund sizes, stock universes, and model comparisons are listed in `REPLICATION.md`.
+The daily portfolio values are in `results/growth.csv`. The other fund sizes, stock universes, and model comparisons are listed in `REPLICATION.md`.
 
 ## Data and processing
 

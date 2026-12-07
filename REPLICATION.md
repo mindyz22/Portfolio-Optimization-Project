@@ -5,10 +5,10 @@
 | Experiment | Implementation | Reported output in `results/` |
 |---|---|---|
 | 120 return EWMA settings and 20 volatility/correlation settings | `src/forecast_grid.jl` runs the search. `analysis/grid_plot.py` draws the heatmaps. | `return_grid.csv`, `risk_grid_months.csv`, `risk_grid.csv`, `forecast_settings.csv` |
-| Robust radius and nonlinear risk penalty | `src/calibration.jl` fits the 3 robust and 9 nonlinear candidates before 2020. | `parameters.csv`, `calibration_growth.png` |
-| Simplex LP, robust LP, nonlinear, equal weight and capped minimum variance | `src/models.jl`, `src/strategies.jl`, `backtest.jl` | `reference_metrics.csv`, `growth.png` |
+| Robust radius and nonlinear risk penalty | `src/calibration.jl` fits the 3 robust and 9 nonlinear candidates before 2020. | `parameters.csv`, `calibration_growth.csv` |
+| Simplex LP, robust LP, nonlinear, equal weight and capped minimum variance | `src/models.jl`, `src/strategies.jl`, `backtest.jl` | `reference_metrics.csv`, `growth.csv` |
 | S&P 500 total return and U.S. market total return | `data/public_series.py` sources the series. `analysis/plots.py` evaluates both on the portfolio dates. | `benchmarks.csv` |
-| Fund sizes, universe sizes, uncertainty, risk and turnover controls | `backtest.jl` and `analysis/plots.py` | `all_model_metrics.csv`, `universe_gain.csv`, `turnover_calibration.csv`, `costs.png` |
+| Fund sizes, universe sizes, uncertainty, risk and turnover controls | `backtest.jl` and `analysis/plots.py` | `all_model_metrics.csv`, `universe_gain.csv`, `turnover_calibration.csv`, `summary.csv` |
 | Concentration and robust-radius sensitivity at a rebalance | `snapshot.jl`, `analysis/holdings.py`, `analysis/robustness.py` | `snapshot.csv`, `radius.csv` |
 | Simplex drawdown attribution and missing-delisting sensitivity | `analysis/attribution.jl`, `analysis/recoveries.jl`, `analysis/sensitivity.py` | `simplex_attribution.csv`, `delisting_sensitivity.csv` |
 
@@ -33,7 +33,7 @@ Restart each evaluation book at $100 for January 2020–September 2026. The team
 
 ## Reproduce the study
 
-From the repository root, install Julia 1.10 and use Python 3.10 or later. The repository includes aggregate daily results, model parameters and figures. To rebuild the performance tables and grid and growth figures from those results:
+From the repository root, install Julia 1.10 and use Python 3.10 or later. The repository includes aggregate daily results and model parameters. To rebuild the performance tables and grid and growth figures from those results:
 
 ```bash
 python3 -m venv .venv
