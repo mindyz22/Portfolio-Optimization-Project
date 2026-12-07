@@ -1,0 +1,25 @@
+Daily coverage
+start=2000-01-03, stop=2026-09-30, sessions=6726
+Import
+source_rows=51962507, unique_rows=51950593, repeat_rows=11914
+Eligible universes
+first_signal=2005-01-31, last_signal=2026-08-31, smallest_100=100, smallest_300=300, smallest_1000=1000, signals=260
+Delisting audit
+status=event_only, events=11
+status=matched, events=14360
+status=unresolved_return, events=822
+Benchmark overlap
+sessions=6726, market_days=6726, rf_days=6726, index_returns=6725
+Price flag coverage
+fallback=false, rows=51950593
+Fund size inputs
+ranked_rows=260000, min_adv=8.164071885e6, min_vol=0.00046477514489345743, missing_input=0
+Security history
+intervals=195423, securities=42031, condition_known=0
+
+Overlap with earlier 2020–2026 file
+Annual row counts and order-independent fingerprints agreed for the PERMNO, date, return, previous price date, delisting flag, missing-return flag and duration tuples in all seven overlapping calendar years.
+Unique overlapping security-days: 15,913,051.
+Raw daily export rows before 2020: 36,046,465.
+
+All eleven event-only returns have a valid source flag and an observed last trading date. The only event-only record in the 2020–2026 holdout was on March 30, 2020. No study portfolio was exposed to an unresolved event that day.

@@ -1,0 +1,2 @@
+mode=full
+terminal_policy=writeoff
