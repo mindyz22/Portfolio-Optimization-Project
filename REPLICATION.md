@@ -33,7 +33,7 @@ Restart each evaluation book at $100 for January 2020–September 2026. The team
 
 ## Reproduce the study
 
-From the `portfolio_lab` directory, install Julia 1.10 and use Python 3.10 or later. The repository includes aggregate daily results, model parameters and figures. To rebuild the performance tables and grid and growth figures from those results:
+From the repository root, install Julia 1.10 and use Python 3.10 or later. The repository includes aggregate daily results, model parameters and figures. To rebuild the performance tables and grid and growth figures from those results:
 
 ```bash
 python3 -m venv .venv

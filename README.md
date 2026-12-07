@@ -40,7 +40,6 @@ The cleaning code removes duplicate rows, checks for conflicting records, and jo
 To rebuild the data, install Julia 1.10 and Python 3.10 or later. Save the three exports in `~/Downloads` as `daily.csv.gz`, `history.csv.gz`, and `delistings.csv.gz`. From the repository root, run:
 
 ```bash
-cd portfolio_lab
 mkdir -p runs
 julia --project=. -e 'using Pkg; Pkg.instantiate()'
 python3 data/public_series.py runs/public.csv
